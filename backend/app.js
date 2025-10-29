@@ -1,4 +1,4 @@
-import "./config/passport.js";
+import "./config/passport.js"; //Run this file once to configure passport so that we can use it in routes
 
 import apiRoutes from "./routes/api.js";
 import authRoutes from "./routes/auth.js";
