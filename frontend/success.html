@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login Success</title>
+  </head>
+  <body style="text-align: center; margin-top: 100px">
+    <h2 id="msg">Processing...</h2>
+
+    <script>
+      // Extract JWT token from URL
+      //URLSearchParams helps you create, read, update, and manipulate query strings without manually parsing them.
+      const urlParams = new URLSearchParams(window.location.search);
+      console.log(urlParams);
+
+      const token = urlParams.get("token");
+      console.log(token);
+
+      if (token) {
+        // localStorage.setItem is used to store data permanently (until cleared) in the browser
+        localStorage.setItem("rameshwer", token);
+        document.getElementById("msg").innerText = "Logged in successfully!";
+      } else {
+        document.getElementById("msg").innerText = "Login failed!";
+      }
+    </script>
+  </body>
+</html>
